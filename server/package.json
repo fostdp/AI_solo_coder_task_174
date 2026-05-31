@@ -1,0 +1,15 @@
+{
+  "name": "pv-dust-simulation-server",
+  "version": "1.0.0",
+  "description": "光伏板积灰遮挡模拟后端服务",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "sql.js": "^1.10.3"
+  }
+}
